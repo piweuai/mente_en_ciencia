@@ -1,2 +1,3 @@
-# mente_en_ciencia
+# index.html
+
 pagina educativa sobre sustancias psicoactivas
